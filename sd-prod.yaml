@@ -14,3 +14,20 @@
    AWSManagedRulesCommonRulesSet:
      - CrossSitescripting_BODY
      - EC2MetaDataSSRF_BODY
+
+     - name: "sd-int"
+  accountId: "024009201259"
+  owasp: allow
+  ipAllowlist:
+    ma-all: allow
+  regions:
+    - global
+    - us-east-1
+    - us-east-2 
+    - ca-central-1
+  owaspExcludeRules:
+   AWSManagedRulesBotControlRuleSet:
+     - SignalAutmatedBrowser
+   AWSManagedRulesCommonRulesSet:
+     - CrossSitescripting_BODY
+     - EC2MetaDataSSRF_BODY
