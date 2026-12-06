@@ -1,0 +1,18 @@
+accounts:
+  - name: "sterling-ops"
+    accountId: "086524572673"
+    owasp: block
+    ipAllowlist:
+      ma-all: allow
+      legacy-nat: allow
+    regions:
+      - global
+      - us-east-1
+      - us-east-2
+      - ca-central-1
+    owaspExcludeRules:
+      AWSManagedRulesBotControlRuleSet:
+        - SignalAutmatedBrowser
+      AWSManagedRulesCommonRulesSet:
+        - CrossSitescripting_BODY
+        - EC2MetaDataSSRF_BODY
